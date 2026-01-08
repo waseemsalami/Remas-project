@@ -1,0 +1,102 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+/* Body */
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #ffffff;
+  min-height: 100vh;
+  padding: 40px;
+}
+
+/* Main container feel */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(8px);
+  z-index: -1;
+}
+
+/* Headings */
+h1 {
+  font-size: 3rem;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+  color: #00e0ff;
+}
+
+h2 {
+  margin-top: 40px;
+  margin-bottom: 10px;
+  font-size: 1.8rem;
+  color: #00ffd5;
+}
+
+h3 {
+  margin-top: 35px;
+  margin-bottom: 10px;
+  font-size: 1.4rem;
+  color: #ffd369;
+}
+
+/* Paragraphs */
+p {
+  max-width: 700px;
+  line-height: 1.7;
+  margin-bottom: 15px;
+  color: #e6e6e6;
+}
+
+/* List */
+ul {
+  list-style: none;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  max-width: 400px;
+}
+
+ul li {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 12px 18px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  cursor: default;
+}
+
+/* Hover effect */
+ul li:hover {
+  background: rgba(0, 224, 255, 0.2);
+  transform: translateX(8px);
+}
+
+/* Section spacing */
+h2 + p,
+h3 + p {
+  margin-top: 5px;
+}
+
+/* Smooth look on small screens */
+@media (max-width: 768px) {
+  body {
+    padding: 25px;
+  }
+
+  h1 {
+    font-size: 2.2rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+}
